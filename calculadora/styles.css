@@ -92,3 +92,11 @@ body {
 [data-action="delete"]:hover {
     background: #c05621;
 }
+
+[data-action="percentage"] {
+    background: #442a18;
+}
+
+[data-action="percentage"]:hover {
+    background: #3a2217;
+}

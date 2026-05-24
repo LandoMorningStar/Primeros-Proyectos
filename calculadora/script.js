@@ -35,6 +35,11 @@ document.addEventListener('click', function(e) {
         updateScreen();
     }
 
+    if (action == 'percentage') {
+        currentInput = (eval(currentInput) / 100).toString();
+        updateScreen();
+    }
+
     if (action == 'calculate') {
         try {
             // evalúa la operación matemática
@@ -56,3 +61,10 @@ document.addEventListener('click', function(e) {
 function updateScreen() {
     screen.value = currentInput;
 }
+
+document.addEventListener('keydown', function(e) {
+    if (e.key == 'Enter') {
+        currentInput = eval(currentInput).toString();
+        updateScreen();
+    }
+});
