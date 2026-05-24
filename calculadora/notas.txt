@@ -1,0 +1,7 @@
+Variables	let currentInput = '' Guardan datos en memoria
+Funciones	updateScreen() Reutilizan código
+Eventos	addEventListener('click')	Capturan acciones del usuario
+DOM	document.getElementById()	Manipulan HTML con JS
+Condicionales	if (action === 'number') Toman decisiones
+Switch/Case	(próximamente aprenderás)	Alternativa a múltiples if
+Try/Catch	try { eval(...) } catch	Manejan errores
