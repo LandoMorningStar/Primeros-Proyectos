@@ -5,3 +5,4 @@ DOM	document.getElementById()	Manipulan HTML con JS
 Condicionales	if (action === 'number') Toman decisiones
 Switch/Case	(próximamente aprenderás)	Alternativa a múltiples if
 Try/Catch	try { eval(...) } catch	Manejan errores
+
